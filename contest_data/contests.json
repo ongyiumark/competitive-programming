@@ -394,5 +394,38 @@
         "link": "/contest/2220/problem/F"
       }
     }
+  },
+  "CFC2295": {
+    "name": "Codeforces Round 1140 (Div. 3)",
+    "tasks": {
+      "A": {
+        "name": "Keys and Lockers",
+        "link": "/contest/2295/problem/A"
+      },
+      "B": {
+        "name": "Banana Boxes",
+        "link": "/contest/2295/problem/B"
+      },
+      "C": {
+        "name": "Tedious Problem",
+        "link": "/contest/2295/problem/C"
+      },
+      "D": {
+        "name": "Big Jumps",
+        "link": "/contest/2295/problem/D"
+      },
+      "E": {
+        "name": "Division Path",
+        "link": "/contest/2295/problem/E"
+      },
+      "F": {
+        "name": "Monkey Jumps",
+        "link": "/contest/2295/problem/F"
+      },
+      "G": {
+        "name": "Shortest Statement Ever",
+        "link": "/contest/2295/problem/G"
+      }
+    }
   }
 }

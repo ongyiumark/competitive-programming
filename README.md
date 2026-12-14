@@ -9,7 +9,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 |Category|Number Solved|
 |:-:|:-:|
 |AtCoder|58|
-|Codeforces|12|
+|Codeforces|19|
 <!-- END_STATS -->
 
 All Problems
@@ -138,6 +138,21 @@ All Problems
 - [CFC2220_C.cpp](/Codeforces/Contests/Division%202/CFC2220/CFC2220_C.cpp) - [Grid L](https://codeforces.com/contest/2220/problem/C)
 - [CFC2220_D1.cpp](/Codeforces/Contests/Division%202/CFC2220/CFC2220_D1.cpp) - [Unique Values (Easy version)](https://codeforces.com/contest/2220/problem/D1)
 - [CFC2220_D2.cpp](/Codeforces/Contests/Division%202/CFC2220/CFC2220_D2.cpp) - [Unique Values (Hard version)](https://codeforces.com/contest/2220/problem/D2)
+</details>
+</details>
+<details>
+<summary>Division 3</summary>
+
+<details>
+<summary>CFC2295 - Codeforces Round 1140 (Div. 3)</summary>
+
+- [CFC2295_A.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_A.cpp) - [Keys and Lockers](https://codeforces.com/contest/2295/problem/A)
+- [CFC2295_B.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_B.cpp) - [Banana Boxes](https://codeforces.com/contest/2295/problem/B)
+- [CFC2295_C.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_C.cpp) - [Tedious Problem](https://codeforces.com/contest/2295/problem/C)
+- [CFC2295_D.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_D.cpp) - [Big Jumps](https://codeforces.com/contest/2295/problem/D)
+- [CFC2295_E.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_E.cpp) - [Division Path](https://codeforces.com/contest/2295/problem/E)
+- [CFC2295_F.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_F.cpp) - [Monkey Jumps](https://codeforces.com/contest/2295/problem/F)
+- [CFC2295_G.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_G.cpp) - [Shortest Statement Ever](https://codeforces.com/contest/2295/problem/G)
 </details>
 </details>
 <details>

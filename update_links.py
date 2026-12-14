@@ -16,7 +16,7 @@ from utils import (
   natural_sort_key,
 )
 
-REQUEST_TIMEOUT = 10
+REQUEST_TIMEOUT = 30
 USER_AGENT = (
   "Mozilla/5.0 (compatible; competitive-programming-updater/2.0; "
   "+https://github.com/ongyiumark/competitive-programming)"
@@ -89,7 +89,7 @@ def get_codeforces_contest_details(
 ) -> Contest:
   """Fetches contest details from the official Codeforces API."""
   api_url = (
-    f"https://codeforces.com/api/contest.standings?contestId={contest_id}&from=1&count=1"
+    f"https://codeforces.com/api/contest.standings?contestId={contest_id}"
   )
   response = requests.get(
     api_url,

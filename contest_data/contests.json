@@ -296,6 +296,39 @@
       }
     }
   },
+  "ABC482": {
+    "name": "AtCoder Beginner Contest 482",
+    "tasks": {
+      "A": {
+        "name": "Nigiri",
+        "link": "/contests/ABC482/tasks/abc482_a"
+      },
+      "B": {
+        "name": "Blank Bingo",
+        "link": "/contests/ABC482/tasks/abc482_b"
+      },
+      "C": {
+        "name": "Band Count",
+        "link": "/contests/ABC482/tasks/abc482_c"
+      },
+      "D": {
+        "name": "Wannabe Zombie",
+        "link": "/contests/ABC482/tasks/abc482_d"
+      },
+      "E": {
+        "name": "Diameter Endpoint Colors",
+        "link": "/contests/ABC482/tasks/abc482_e"
+      },
+      "F": {
+        "name": "Mod M Divisor",
+        "link": "/contests/ABC482/tasks/abc482_f"
+      },
+      "G": {
+        "name": "Degree Harmony 2",
+        "link": "/contests/ABC482/tasks/abc482_g"
+      }
+    }
+  },
   "CFC2218": {
     "name": "Codeforces Round 1090 (Div. 4)",
     "tasks": {

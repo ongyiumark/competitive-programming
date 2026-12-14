@@ -8,7 +8,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 <!-- START_STATS -->
 |Category|Number Solved|
 |:-:|:-:|
-|AtCoder|54|
+|AtCoder|58|
 |Codeforces|12|
 <!-- END_STATS -->
 
@@ -111,6 +111,14 @@ All Problems
 - [ABC478_C.cpp](/AtCoder/ABC%20400-499/ABC478/ABC478_C.cpp) - [Sort Subarray](https://atcoder.jp/contests/ABC478/tasks/abc478_c)
 - [ABC478_D.cpp](/AtCoder/ABC%20400-499/ABC478/ABC478_D.cpp) - [Range Set Insertion Query](https://atcoder.jp/contests/ABC478/tasks/abc478_d)
 </details>
+<details>
+<summary>ABC482 - AtCoder Beginner Contest 482</summary>
+
+- [ABC482_A.cpp](/AtCoder/ABC%20400-499/ABC482/ABC482_A.cpp) - [Nigiri](https://atcoder.jp/contests/ABC482/tasks/abc482_a)
+- [ABC482_B.cpp](/AtCoder/ABC%20400-499/ABC482/ABC482_B.cpp) - [Blank Bingo](https://atcoder.jp/contests/ABC482/tasks/abc482_b)
+- [ABC482_C.cpp](/AtCoder/ABC%20400-499/ABC482/ABC482_C.cpp) - [Band Count](https://atcoder.jp/contests/ABC482/tasks/abc482_c)
+- [ABC482_D.cpp](/AtCoder/ABC%20400-499/ABC482/ABC482_D.cpp) - [Wannabe Zombie](https://atcoder.jp/contests/ABC482/tasks/abc482_d)
+</details>
 </details>
 </details>
 <details>
@@ -155,7 +163,7 @@ To Upsolve
 ---
 <!-- START_UPSOLVE -->
 <details>
-<summary>AtCoder (9 to upsolve)</summary>
+<summary>AtCoder (12 to upsolve)</summary>
 
 <details>
 <summary>ABC448 - AtCoder Beginner Contest 448 (6/7 solved · 1 remaining)</summary>
@@ -185,6 +193,13 @@ To Upsolve
 - E - [lt and le](https://atcoder.jp/contests/ABC478/tasks/abc478_e)
 - F - [Min-First Search](https://atcoder.jp/contests/ABC478/tasks/abc478_f)
 - G - [Division Point Hull](https://atcoder.jp/contests/ABC478/tasks/abc478_g)
+</details>
+<details>
+<summary>ABC482 - AtCoder Beginner Contest 482 (4/7 solved · 3 remaining)</summary>
+
+- E - [Diameter Endpoint Colors](https://atcoder.jp/contests/ABC482/tasks/abc482_e)
+- F - [Mod M Divisor](https://atcoder.jp/contests/ABC482/tasks/abc482_f)
+- G - [Degree Harmony 2](https://atcoder.jp/contests/ABC482/tasks/abc482_g)
 </details>
 </details>
 

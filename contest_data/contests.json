@@ -395,6 +395,64 @@
       }
     }
   },
+  "CFC2293": {
+    "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
+    "tasks": {
+      "A": {
+        "name": "Sticky Key",
+        "link": "/contest/2293/problem/A"
+      },
+      "B": {
+        "name": "Divisibility and XOR",
+        "link": "/contest/2293/problem/B"
+      },
+      "C": {
+        "name": "Suitable Pairs",
+        "link": "/contest/2293/problem/C"
+      },
+      "D": {
+        "name": "Weight of All Permutations",
+        "link": "/contest/2293/problem/D"
+      },
+      "E": {
+        "name": "Subsegment Inversion",
+        "link": "/contest/2293/problem/E"
+      },
+      "F": {
+        "name": "Minus 1 and Minus 2",
+        "link": "/contest/2293/problem/F"
+      }
+    }
+  },
+  "CFC2294": {
+    "name": "Codeforces Round 1139 (Div. 2)",
+    "tasks": {
+      "A": {
+        "name": "Domino String",
+        "link": "/contest/2294/problem/A"
+      },
+      "B": {
+        "name": "Koshary II",
+        "link": "/contest/2294/problem/B"
+      },
+      "C": {
+        "name": "Double Split Experiment",
+        "link": "/contest/2294/problem/C"
+      },
+      "D": {
+        "name": "Drama",
+        "link": "/contest/2294/problem/D"
+      },
+      "E": {
+        "name": "Magnetic",
+        "link": "/contest/2294/problem/E"
+      },
+      "F": {
+        "name": "Homecoming",
+        "link": "/contest/2294/problem/F"
+      }
+    }
+  },
   "CFC2295": {
     "name": "Codeforces Round 1140 (Div. 3)",
     "tasks": {
@@ -425,6 +483,39 @@
       "G": {
         "name": "Shortest Statement Ever",
         "link": "/contest/2295/problem/G"
+      }
+    }
+  },
+  "CFC2297": {
+    "name": "Codeforces Round 1141 (Div. 2)",
+    "tasks": {
+      "A": {
+        "name": "Insert a Number",
+        "link": "/contest/2297/problem/A"
+      },
+      "B": {
+        "name": "Cut by GCD",
+        "link": "/contest/2297/problem/B"
+      },
+      "C": {
+        "name": "MEX and XOR",
+        "link": "/contest/2297/problem/C"
+      },
+      "D1": {
+        "name": "Add and Protect (easy version)",
+        "link": "/contest/2297/problem/D1"
+      },
+      "D2": {
+        "name": "Add and Protect (hard version)",
+        "link": "/contest/2297/problem/D2"
+      },
+      "E": {
+        "name": "Array Generator",
+        "link": "/contest/2297/problem/E"
+      },
+      "F": {
+        "name": "Left Right, Right Left...",
+        "link": "/contest/2297/problem/F"
       }
     }
   }

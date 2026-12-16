@@ -9,7 +9,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 |Category|Number Solved|
 |:-:|:-:|
 |AtCoder|58|
-|Codeforces|19|
+|Codeforces|30|
 <!-- END_STATS -->
 
 All Problems
@@ -139,6 +139,29 @@ All Problems
 - [CFC2220_D1.cpp](/Codeforces/Contests/Division%202/CFC2220/CFC2220_D1.cpp) - [Unique Values (Easy version)](https://codeforces.com/contest/2220/problem/D1)
 - [CFC2220_D2.cpp](/Codeforces/Contests/Division%202/CFC2220/CFC2220_D2.cpp) - [Unique Values (Hard version)](https://codeforces.com/contest/2220/problem/D2)
 </details>
+<details>
+<summary>CFC2293 - Educational Codeforces Round 197 (Rated for Div. 2)</summary>
+
+- [CFC2293_A.cpp](/Codeforces/Contests/Division%202/CFC2293/CFC2293_A.cpp) - [Sticky Key](https://codeforces.com/contest/2293/problem/A)
+- [CFC2293_B.cpp](/Codeforces/Contests/Division%202/CFC2293/CFC2293_B.cpp) - [Divisibility and XOR](https://codeforces.com/contest/2293/problem/B)
+- [CFC2293_C.cpp](/Codeforces/Contests/Division%202/CFC2293/CFC2293_C.cpp) - [Suitable Pairs](https://codeforces.com/contest/2293/problem/C)
+- [CFC2293_D.cpp](/Codeforces/Contests/Division%202/CFC2293/CFC2293_D.cpp) - [Weight of All Permutations](https://codeforces.com/contest/2293/problem/D)
+</details>
+<details>
+<summary>CFC2294 - Codeforces Round 1139 (Div. 2)</summary>
+
+- [CFC2294_A.cpp](/Codeforces/Contests/Division%202/CFC2294/CFC2294_A.cpp) - [Domino String](https://codeforces.com/contest/2294/problem/A)
+- [CFC2294_B.cpp](/Codeforces/Contests/Division%202/CFC2294/CFC2294_B.cpp) - [Koshary II](https://codeforces.com/contest/2294/problem/B)
+- [CFC2294_C.cpp](/Codeforces/Contests/Division%202/CFC2294/CFC2294_C.cpp) - [Double Split Experiment](https://codeforces.com/contest/2294/problem/C)
+</details>
+<details>
+<summary>CFC2297 - Codeforces Round 1141 (Div. 2)</summary>
+
+- [CFC2297_A.cpp](/Codeforces/Contests/Division%202/CFC2297/CFC2297_A.cpp) - [Insert a Number](https://codeforces.com/contest/2297/problem/A)
+- [CFC2297_B.cpp](/Codeforces/Contests/Division%202/CFC2297/CFC2297_B.cpp) - [Cut by GCD](https://codeforces.com/contest/2297/problem/B)
+- [CFC2297_C.cpp](/Codeforces/Contests/Division%202/CFC2297/CFC2297_C.cpp) - [MEX and XOR](https://codeforces.com/contest/2297/problem/C)
+- [CFC2297_D1.cpp](/Codeforces/Contests/Division%202/CFC2297/CFC2297_D1.cpp) - [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1)
+</details>
 </details>
 <details>
 <summary>Division 3</summary>
@@ -219,13 +242,33 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (2 to upsolve)</summary>
+<summary>Codeforces (10 to upsolve)</summary>
 
 <details>
 <summary>CFC2220 - Codeforces Round 1093 (Div. 2) (5/7 solved · 2 remaining)</summary>
 
 - E - [Coloring a Red Black Tree](https://codeforces.com/contest/2220/problem/E)
 - F - [MEX Replacement on Tree](https://codeforces.com/contest/2220/problem/F)
+</details>
+<details>
+<summary>CFC2293 - Educational Codeforces Round 197 (Rated for Div. 2) (4/6 solved · 2 remaining)</summary>
+
+- E - [Subsegment Inversion](https://codeforces.com/contest/2293/problem/E)
+- F - [Minus 1 and Minus 2](https://codeforces.com/contest/2293/problem/F)
+</details>
+<details>
+<summary>CFC2294 - Codeforces Round 1139 (Div. 2) (3/6 solved · 3 remaining)</summary>
+
+- D - [Drama](https://codeforces.com/contest/2294/problem/D)
+- E - [Magnetic](https://codeforces.com/contest/2294/problem/E)
+- F - [Homecoming](https://codeforces.com/contest/2294/problem/F)
+</details>
+<details>
+<summary>CFC2297 - Codeforces Round 1141 (Div. 2) (4/7 solved · 3 remaining)</summary>
+
+- D2 - [Add and Protect (hard version)](https://codeforces.com/contest/2297/problem/D2)
+- E - [Array Generator](https://codeforces.com/contest/2297/problem/E)
+- F - [Left Right, Right Left...](https://codeforces.com/contest/2297/problem/F)
 </details>
 </details>
 <!-- END_UPSOLVE -->

@@ -8,8 +8,8 @@ This is an archive of the problems that I've solved starting Apr 2026.
 <!-- START_STATS -->
 |Category|Number Solved|
 |:-:|:-:|
-|AtCoder|58|
-|Codeforces|30|
+|AtCoder|59|
+|Codeforces|32|
 <!-- END_STATS -->
 
 All Problems
@@ -18,6 +18,15 @@ All Problems
 <details>
 <summary>AtCoder</summary>
 
+<details>
+<summary>ABC 300-399</summary>
+
+<details>
+<summary>ABC350 - AtCoder Beginner Contest 350</summary>
+
+- [ABC350_E.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_E.cpp) - [Toward 0](https://atcoder.jp/contests/ABC350/tasks/abc350_e)
+</details>
+</details>
 <details>
 <summary>ABC 400-499</summary>
 
@@ -131,6 +140,18 @@ All Problems
 <summary>Division 2</summary>
 
 <details>
+<summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024</summary>
+
+- [CFC1983_D.cpp](/Codeforces/Contests/Division%202/CFC1983/CFC1983_D.cpp) - [Swap Dilemma](https://codeforces.com/contest/1983/problem/D)
+- [CFC1983_D_optimized.cpp](/Codeforces/Contests/Division%202/CFC1983/CFC1983_D_optimized.cpp) - [Swap Dilemma](https://codeforces.com/contest/1983/problem/D)
+</details>
+<details>
+<summary>CFC1990 - Codeforces Round 960 (Div. 2)</summary>
+
+- [CFC1990_C.cpp](/Codeforces/Contests/Division%202/CFC1990/CFC1990_C.cpp) - [Mad MAD Sum](https://codeforces.com/contest/1990/problem/C)
+- [CFC1990_C_optimized.cpp](/Codeforces/Contests/Division%202/CFC1990/CFC1990_C_optimized.cpp) - [Mad MAD Sum](https://codeforces.com/contest/1990/problem/C)
+</details>
+<details>
 <summary>CFC2220 - Codeforces Round 1093 (Div. 2)</summary>
 
 - [CFC2220_A.cpp](/Codeforces/Contests/Division%202/CFC2220/CFC2220_A.cpp) - [Blocked](https://codeforces.com/contest/2220/problem/A)
@@ -201,8 +222,18 @@ To Upsolve
 ---
 <!-- START_UPSOLVE -->
 <details>
-<summary>AtCoder (12 to upsolve)</summary>
+<summary>AtCoder (18 to upsolve)</summary>
 
+<details>
+<summary>ABC350 - AtCoder Beginner Contest 350 (1/7 solved · 6 remaining)</summary>
+
+- A - [Past ABCs](https://atcoder.jp/contests/ABC350/tasks/abc350_a)
+- B - [Dentist Aoki](https://atcoder.jp/contests/ABC350/tasks/abc350_b)
+- C - [Sort](https://atcoder.jp/contests/ABC350/tasks/abc350_c)
+- D - [New Friends](https://atcoder.jp/contests/ABC350/tasks/abc350_d)
+- F - [Transpose](https://atcoder.jp/contests/ABC350/tasks/abc350_f)
+- G - [Mediator](https://atcoder.jp/contests/ABC350/tasks/abc350_g)
+</details>
 <details>
 <summary>ABC448 - AtCoder Beginner Contest 448 (6/7 solved · 1 remaining)</summary>
 
@@ -242,8 +273,28 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (10 to upsolve)</summary>
+<summary>Codeforces (22 to upsolve)</summary>
 
+<details>
+<summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (1/7 solved · 6 remaining)</summary>
+
+- A - [Array Divisibility](https://codeforces.com/contest/1983/problem/A)
+- B - [Corner Twist](https://codeforces.com/contest/1983/problem/B)
+- C - [Have Your Cake and Eat It Too](https://codeforces.com/contest/1983/problem/C)
+- E - [I Love Balls](https://codeforces.com/contest/1983/problem/E)
+- F - [array-value](https://codeforces.com/contest/1983/problem/F)
+- G - [Your Loss](https://codeforces.com/contest/1983/problem/G)
+</details>
+<details>
+<summary>CFC1990 - Codeforces Round 960 (Div. 2) (1/7 solved · 6 remaining)</summary>
+
+- A - [Submission Bait](https://codeforces.com/contest/1990/problem/A)
+- B - [Array Craft](https://codeforces.com/contest/1990/problem/B)
+- D - [Grid Puzzle](https://codeforces.com/contest/1990/problem/D)
+- E1 - [Catch the Mole(Easy Version)](https://codeforces.com/contest/1990/problem/E1)
+- E2 - [Catch the Mole(Hard Version)](https://codeforces.com/contest/1990/problem/E2)
+- F - [Polygonal Segments](https://codeforces.com/contest/1990/problem/F)
+</details>
 <details>
 <summary>CFC2220 - Codeforces Round 1093 (Div. 2) (5/7 solved · 2 remaining)</summary>
 

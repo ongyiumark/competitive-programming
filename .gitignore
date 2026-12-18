@@ -1,6 +1,7 @@
 ongoing/
 venv/
 basura*
+training_log.md
 
 # macOS
 .DS_Store

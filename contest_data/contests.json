@@ -1,4 +1,37 @@
 {
+  "ABC350": {
+    "name": "AtCoder Beginner Contest 350",
+    "tasks": {
+      "A": {
+        "name": "Past ABCs",
+        "link": "/contests/ABC350/tasks/abc350_a"
+      },
+      "B": {
+        "name": "Dentist Aoki",
+        "link": "/contests/ABC350/tasks/abc350_b"
+      },
+      "C": {
+        "name": "Sort",
+        "link": "/contests/ABC350/tasks/abc350_c"
+      },
+      "D": {
+        "name": "New Friends",
+        "link": "/contests/ABC350/tasks/abc350_d"
+      },
+      "E": {
+        "name": "Toward 0",
+        "link": "/contests/ABC350/tasks/abc350_e"
+      },
+      "F": {
+        "name": "Transpose",
+        "link": "/contests/ABC350/tasks/abc350_f"
+      },
+      "G": {
+        "name": "Mediator",
+        "link": "/contests/ABC350/tasks/abc350_g"
+      }
+    }
+  },
   "ABC448": {
     "name": "AtCoder Beginner Contest 448",
     "tasks": {
@@ -326,6 +359,72 @@
       "G": {
         "name": "Degree Harmony 2",
         "link": "/contests/ABC482/tasks/abc482_g"
+      }
+    }
+  },
+  "CFC1983": {
+    "name": "Codeforces Round 956 (Div. 2) and ByteRace 2024",
+    "tasks": {
+      "A": {
+        "name": "Array Divisibility",
+        "link": "/contest/1983/problem/A"
+      },
+      "B": {
+        "name": "Corner Twist",
+        "link": "/contest/1983/problem/B"
+      },
+      "C": {
+        "name": "Have Your Cake and Eat It Too",
+        "link": "/contest/1983/problem/C"
+      },
+      "D": {
+        "name": "Swap Dilemma",
+        "link": "/contest/1983/problem/D"
+      },
+      "E": {
+        "name": "I Love Balls",
+        "link": "/contest/1983/problem/E"
+      },
+      "F": {
+        "name": "array-value",
+        "link": "/contest/1983/problem/F"
+      },
+      "G": {
+        "name": "Your Loss",
+        "link": "/contest/1983/problem/G"
+      }
+    }
+  },
+  "CFC1990": {
+    "name": "Codeforces Round 960 (Div. 2)",
+    "tasks": {
+      "A": {
+        "name": "Submission Bait",
+        "link": "/contest/1990/problem/A"
+      },
+      "B": {
+        "name": "Array Craft",
+        "link": "/contest/1990/problem/B"
+      },
+      "C": {
+        "name": "Mad MAD Sum",
+        "link": "/contest/1990/problem/C"
+      },
+      "D": {
+        "name": "Grid Puzzle",
+        "link": "/contest/1990/problem/D"
+      },
+      "E1": {
+        "name": "Catch the Mole(Easy Version)",
+        "link": "/contest/1990/problem/E1"
+      },
+      "E2": {
+        "name": "Catch the Mole(Hard Version)",
+        "link": "/contest/1990/problem/E2"
+      },
+      "F": {
+        "name": "Polygonal Segments",
+        "link": "/contest/1990/problem/F"
       }
     }
   },

@@ -8,8 +8,8 @@ This is an archive of the problems that I've solved starting Apr 2026.
 <!-- START_STATS -->
 |Category|Number Solved|
 |:-:|:-:|
-|AtCoder|59|
-|Codeforces|32|
+|AtCoder|60|
+|Codeforces|34|
 <!-- END_STATS -->
 
 All Problems
@@ -25,6 +25,11 @@ All Problems
 <summary>ABC350 - AtCoder Beginner Contest 350</summary>
 
 - [ABC350_E.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_E.cpp) - [Toward 0](https://atcoder.jp/contests/ABC350/tasks/abc350_e)
+</details>
+<details>
+<summary>ABC380 - AtCoder Beginner Contest 380</summary>
+
+- [ABC380_E.cpp](/AtCoder/ABC%20300-399/ABC380/ABC380_E.cpp) - [1D Bucket Tool](https://atcoder.jp/contests/ABC380/tasks/abc380_e)
 </details>
 </details>
 <details>
@@ -188,6 +193,11 @@ All Problems
 <summary>Division 3</summary>
 
 <details>
+<summary>CFC2014 - Codeforces Round 974 (Div. 3)</summary>
+
+- [CFC2014_E.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_E.cpp) - [Rendez-vous de Marian et Robin](https://codeforces.com/contest/2014/problem/E)
+</details>
+<details>
 <summary>CFC2295 - Codeforces Round 1140 (Div. 3)</summary>
 
 - [CFC2295_A.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_A.cpp) - [Keys and Lockers](https://codeforces.com/contest/2295/problem/A)
@@ -202,6 +212,11 @@ All Problems
 <details>
 <summary>Division 4</summary>
 
+<details>
+<summary>CFC1985 - Codeforces Round 952 (Div. 4)</summary>
+
+- [CFC1985_F.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_F.cpp) - [Final Boss](https://codeforces.com/contest/1985/problem/F)
+</details>
 <details>
 <summary>CFC2218 - Codeforces Round 1090 (Div. 4)</summary>
 
@@ -222,7 +237,7 @@ To Upsolve
 ---
 <!-- START_UPSOLVE -->
 <details>
-<summary>AtCoder (18 to upsolve)</summary>
+<summary>AtCoder (24 to upsolve)</summary>
 
 <details>
 <summary>ABC350 - AtCoder Beginner Contest 350 (1/7 solved · 6 remaining)</summary>
@@ -233,6 +248,16 @@ To Upsolve
 - D - [New Friends](https://atcoder.jp/contests/ABC350/tasks/abc350_d)
 - F - [Transpose](https://atcoder.jp/contests/ABC350/tasks/abc350_f)
 - G - [Mediator](https://atcoder.jp/contests/ABC350/tasks/abc350_g)
+</details>
+<details>
+<summary>ABC380 - AtCoder Beginner Contest 380 (1/7 solved · 6 remaining)</summary>
+
+- A - [123233](https://atcoder.jp/contests/ABC380/tasks/abc380_a)
+- B - [Hurdle Parsing](https://atcoder.jp/contests/ABC380/tasks/abc380_b)
+- C - [Move Segment](https://atcoder.jp/contests/ABC380/tasks/abc380_c)
+- D - [Strange Mirroring](https://atcoder.jp/contests/ABC380/tasks/abc380_d)
+- F - [Exchange Game](https://atcoder.jp/contests/ABC380/tasks/abc380_f)
+- G - [Another Shuffle Window](https://atcoder.jp/contests/ABC380/tasks/abc380_g)
 </details>
 <details>
 <summary>ABC448 - AtCoder Beginner Contest 448 (6/7 solved · 1 remaining)</summary>
@@ -273,7 +298,7 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (22 to upsolve)</summary>
+<summary>Codeforces (37 to upsolve)</summary>
 
 <details>
 <summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (1/7 solved · 6 remaining)</summary>
@@ -286,6 +311,18 @@ To Upsolve
 - G - [Your Loss](https://codeforces.com/contest/1983/problem/G)
 </details>
 <details>
+<summary>CFC1985 - Codeforces Round 952 (Div. 4) (1/9 solved · 8 remaining)</summary>
+
+- A - [Creating Words](https://codeforces.com/contest/1985/problem/A)
+- B - [Maximum Multiple Sum](https://codeforces.com/contest/1985/problem/B)
+- C - [Good Prefixes](https://codeforces.com/contest/1985/problem/C)
+- D - [Manhattan Circle](https://codeforces.com/contest/1985/problem/D)
+- E - [Secret Box](https://codeforces.com/contest/1985/problem/E)
+- G - [D-Function](https://codeforces.com/contest/1985/problem/G)
+- H1 - [Maximize the Largest Component (Easy Version)](https://codeforces.com/contest/1985/problem/H1)
+- H2 - [Maximize the Largest Component (Hard Version)](https://codeforces.com/contest/1985/problem/H2)
+</details>
+<details>
 <summary>CFC1990 - Codeforces Round 960 (Div. 2) (1/7 solved · 6 remaining)</summary>
 
 - A - [Submission Bait](https://codeforces.com/contest/1990/problem/A)
@@ -294,6 +331,17 @@ To Upsolve
 - E1 - [Catch the Mole(Easy Version)](https://codeforces.com/contest/1990/problem/E1)
 - E2 - [Catch the Mole(Hard Version)](https://codeforces.com/contest/1990/problem/E2)
 - F - [Polygonal Segments](https://codeforces.com/contest/1990/problem/F)
+</details>
+<details>
+<summary>CFC2014 - Codeforces Round 974 (Div. 3) (1/8 solved · 7 remaining)</summary>
+
+- A - [Robin Helps](https://codeforces.com/contest/2014/problem/A)
+- B - [Robin Hood and the Major Oak](https://codeforces.com/contest/2014/problem/B)
+- C - [Robin Hood in Town](https://codeforces.com/contest/2014/problem/C)
+- D - [Robert Hood and Mrs Hood](https://codeforces.com/contest/2014/problem/D)
+- F - [Sheriff's Defense](https://codeforces.com/contest/2014/problem/F)
+- G - [Milky Days](https://codeforces.com/contest/2014/problem/G)
+- H - [Robin Hood Archery](https://codeforces.com/contest/2014/problem/H)
 </details>
 <details>
 <summary>CFC2220 - Codeforces Round 1093 (Div. 2) (5/7 solved · 2 remaining)</summary>

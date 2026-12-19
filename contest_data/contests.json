@@ -32,6 +32,39 @@
       }
     }
   },
+  "ABC380": {
+    "name": "AtCoder Beginner Contest 380",
+    "tasks": {
+      "A": {
+        "name": "123233",
+        "link": "/contests/ABC380/tasks/abc380_a"
+      },
+      "B": {
+        "name": "Hurdle Parsing",
+        "link": "/contests/ABC380/tasks/abc380_b"
+      },
+      "C": {
+        "name": "Move Segment",
+        "link": "/contests/ABC380/tasks/abc380_c"
+      },
+      "D": {
+        "name": "Strange Mirroring",
+        "link": "/contests/ABC380/tasks/abc380_d"
+      },
+      "E": {
+        "name": "1D Bucket Tool",
+        "link": "/contests/ABC380/tasks/abc380_e"
+      },
+      "F": {
+        "name": "Exchange Game",
+        "link": "/contests/ABC380/tasks/abc380_f"
+      },
+      "G": {
+        "name": "Another Shuffle Window",
+        "link": "/contests/ABC380/tasks/abc380_g"
+      }
+    }
+  },
   "ABC448": {
     "name": "AtCoder Beginner Contest 448",
     "tasks": {
@@ -395,6 +428,47 @@
       }
     }
   },
+  "CFC1985": {
+    "name": "Codeforces Round 952 (Div. 4)",
+    "tasks": {
+      "A": {
+        "name": "Creating Words",
+        "link": "/contest/1985/problem/A"
+      },
+      "B": {
+        "name": "Maximum Multiple Sum",
+        "link": "/contest/1985/problem/B"
+      },
+      "C": {
+        "name": "Good Prefixes",
+        "link": "/contest/1985/problem/C"
+      },
+      "D": {
+        "name": "Manhattan Circle",
+        "link": "/contest/1985/problem/D"
+      },
+      "E": {
+        "name": "Secret Box",
+        "link": "/contest/1985/problem/E"
+      },
+      "F": {
+        "name": "Final Boss",
+        "link": "/contest/1985/problem/F"
+      },
+      "G": {
+        "name": "D-Function",
+        "link": "/contest/1985/problem/G"
+      },
+      "H1": {
+        "name": "Maximize the Largest Component (Easy Version)",
+        "link": "/contest/1985/problem/H1"
+      },
+      "H2": {
+        "name": "Maximize the Largest Component (Hard Version)",
+        "link": "/contest/1985/problem/H2"
+      }
+    }
+  },
   "CFC1990": {
     "name": "Codeforces Round 960 (Div. 2)",
     "tasks": {
@@ -425,6 +499,43 @@
       "F": {
         "name": "Polygonal Segments",
         "link": "/contest/1990/problem/F"
+      }
+    }
+  },
+  "CFC2014": {
+    "name": "Codeforces Round 974 (Div. 3)",
+    "tasks": {
+      "A": {
+        "name": "Robin Helps",
+        "link": "/contest/2014/problem/A"
+      },
+      "B": {
+        "name": "Robin Hood and the Major Oak",
+        "link": "/contest/2014/problem/B"
+      },
+      "C": {
+        "name": "Robin Hood in Town",
+        "link": "/contest/2014/problem/C"
+      },
+      "D": {
+        "name": "Robert Hood and Mrs Hood",
+        "link": "/contest/2014/problem/D"
+      },
+      "E": {
+        "name": "Rendez-vous de Marian et Robin",
+        "link": "/contest/2014/problem/E"
+      },
+      "F": {
+        "name": "Sheriff's Defense",
+        "link": "/contest/2014/problem/F"
+      },
+      "G": {
+        "name": "Milky Days",
+        "link": "/contest/2014/problem/G"
+      },
+      "H": {
+        "name": "Robin Hood Archery",
+        "link": "/contest/2014/problem/H"
       }
     }
   },

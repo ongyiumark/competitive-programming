@@ -9,7 +9,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 |Category|Number Solved|
 |:-:|:-:|
 |AtCoder|60|
-|Codeforces|34|
+|Codeforces|41|
 <!-- END_STATS -->
 
 All Problems
@@ -195,7 +195,15 @@ All Problems
 <details>
 <summary>CFC2014 - Codeforces Round 974 (Div. 3)</summary>
 
+- [CFC2014_A.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_A.cpp) - [Robin Helps](https://codeforces.com/contest/2014/problem/A)
+- [CFC2014_B.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_B.cpp) - [Robin Hood and the Major Oak](https://codeforces.com/contest/2014/problem/B)
+- [CFC2014_C.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_C.cpp) - [Robin Hood in Town](https://codeforces.com/contest/2014/problem/C)
+- [CFC2014_D.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_D.cpp) - [Robert Hood and Mrs Hood](https://codeforces.com/contest/2014/problem/D)
 - [CFC2014_E.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_E.cpp) - [Rendez-vous de Marian et Robin](https://codeforces.com/contest/2014/problem/E)
+- [CFC2014_F.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_F.cpp) - [Sheriff's Defense](https://codeforces.com/contest/2014/problem/F)
+- [CFC2014_G.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_G.cpp) - [Milky Days](https://codeforces.com/contest/2014/problem/G)
+- [CFC2014_H.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_H.cpp) - [Robin Hood Archery](https://codeforces.com/contest/2014/problem/H)
+- [CFC2014_H_hash.cpp](/Codeforces/Contests/Division%203/CFC2014/CFC2014_H_hash.cpp) - [Robin Hood Archery](https://codeforces.com/contest/2014/problem/H)
 </details>
 <details>
 <summary>CFC2295 - Codeforces Round 1140 (Div. 3)</summary>
@@ -298,7 +306,7 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (37 to upsolve)</summary>
+<summary>Codeforces (30 to upsolve)</summary>
 
 <details>
 <summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (1/7 solved · 6 remaining)</summary>
@@ -331,17 +339,6 @@ To Upsolve
 - E1 - [Catch the Mole(Easy Version)](https://codeforces.com/contest/1990/problem/E1)
 - E2 - [Catch the Mole(Hard Version)](https://codeforces.com/contest/1990/problem/E2)
 - F - [Polygonal Segments](https://codeforces.com/contest/1990/problem/F)
-</details>
-<details>
-<summary>CFC2014 - Codeforces Round 974 (Div. 3) (1/8 solved · 7 remaining)</summary>
-
-- A - [Robin Helps](https://codeforces.com/contest/2014/problem/A)
-- B - [Robin Hood and the Major Oak](https://codeforces.com/contest/2014/problem/B)
-- C - [Robin Hood in Town](https://codeforces.com/contest/2014/problem/C)
-- D - [Robert Hood and Mrs Hood](https://codeforces.com/contest/2014/problem/D)
-- F - [Sheriff's Defense](https://codeforces.com/contest/2014/problem/F)
-- G - [Milky Days](https://codeforces.com/contest/2014/problem/G)
-- H - [Robin Hood Archery](https://codeforces.com/contest/2014/problem/H)
 </details>
 <details>
 <summary>CFC2220 - Codeforces Round 1093 (Div. 2) (5/7 solved · 2 remaining)</summary>

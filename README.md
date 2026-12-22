@@ -9,7 +9,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 |Category|Number Solved|
 |:-:|:-:|
 |AtCoder|60|
-|Codeforces|41|
+|Codeforces|49|
 <!-- END_STATS -->
 
 All Problems
@@ -223,7 +223,15 @@ All Problems
 <details>
 <summary>CFC1985 - Codeforces Round 952 (Div. 4)</summary>
 
+- [CFC1985_A.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_A.cpp) - [Creating Words](https://codeforces.com/contest/1985/problem/A)
+- [CFC1985_B.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_B.cpp) - [Maximum Multiple Sum](https://codeforces.com/contest/1985/problem/B)
+- [CFC1985_C.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_C.cpp) - [Good Prefixes](https://codeforces.com/contest/1985/problem/C)
+- [CFC1985_D.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_D.cpp) - [Manhattan Circle](https://codeforces.com/contest/1985/problem/D)
+- [CFC1985_E.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_E.cpp) - [Secret Box](https://codeforces.com/contest/1985/problem/E)
 - [CFC1985_F.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_F.cpp) - [Final Boss](https://codeforces.com/contest/1985/problem/F)
+- [CFC1985_G.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_G.cpp) - [D-Function](https://codeforces.com/contest/1985/problem/G)
+- [CFC1985_H1.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_H1.cpp) - [Maximize the Largest Component (Easy Version)](https://codeforces.com/contest/1985/problem/H1)
+- [CFC1985_H2.cpp](/Codeforces/Contests/Division%204/CFC1985/CFC1985_H2.cpp) - [Maximize the Largest Component (Hard Version)](https://codeforces.com/contest/1985/problem/H2)
 </details>
 <details>
 <summary>CFC2218 - Codeforces Round 1090 (Div. 4)</summary>
@@ -306,7 +314,7 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (30 to upsolve)</summary>
+<summary>Codeforces (22 to upsolve)</summary>
 
 <details>
 <summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (1/7 solved · 6 remaining)</summary>
@@ -317,18 +325,6 @@ To Upsolve
 - E - [I Love Balls](https://codeforces.com/contest/1983/problem/E)
 - F - [array-value](https://codeforces.com/contest/1983/problem/F)
 - G - [Your Loss](https://codeforces.com/contest/1983/problem/G)
-</details>
-<details>
-<summary>CFC1985 - Codeforces Round 952 (Div. 4) (1/9 solved · 8 remaining)</summary>
-
-- A - [Creating Words](https://codeforces.com/contest/1985/problem/A)
-- B - [Maximum Multiple Sum](https://codeforces.com/contest/1985/problem/B)
-- C - [Good Prefixes](https://codeforces.com/contest/1985/problem/C)
-- D - [Manhattan Circle](https://codeforces.com/contest/1985/problem/D)
-- E - [Secret Box](https://codeforces.com/contest/1985/problem/E)
-- G - [D-Function](https://codeforces.com/contest/1985/problem/G)
-- H1 - [Maximize the Largest Component (Easy Version)](https://codeforces.com/contest/1985/problem/H1)
-- H2 - [Maximize the Largest Component (Hard Version)](https://codeforces.com/contest/1985/problem/H2)
 </details>
 <details>
 <summary>CFC1990 - Codeforces Round 960 (Div. 2) (1/7 solved · 6 remaining)</summary>

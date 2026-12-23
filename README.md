@@ -9,7 +9,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 |Category|Number Solved|
 |:-:|:-:|
 |AtCoder|60|
-|Codeforces|49|
+|Codeforces|58|
 <!-- END_STATS -->
 
 All Problems
@@ -216,6 +216,20 @@ All Problems
 - [CFC2295_F.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_F.cpp) - [Monkey Jumps](https://codeforces.com/contest/2295/problem/F)
 - [CFC2295_G.cpp](/Codeforces/Contests/Division%203/CFC2295/CFC2295_G.cpp) - [Shortest Statement Ever](https://codeforces.com/contest/2295/problem/G)
 </details>
+<details>
+<summary>CFC2304 - Codeforces Round 1142 (Div. 3)</summary>
+
+- [CFC2304_A.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_A.cpp) - [Tired Knights](https://codeforces.com/contest/2304/problem/A)
+- [CFC2304_B.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_B.cpp) - [The Last Piece](https://codeforces.com/contest/2304/problem/B)
+- [CFC2304_C.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_C.cpp) - [Minimum Difference](https://codeforces.com/contest/2304/problem/C)
+- [CFC2304_D.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_D.cpp) - [Ooowl](https://codeforces.com/contest/2304/problem/D)
+- [CFC2304_E.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_E.cpp) - [One-Step Shuffle](https://codeforces.com/contest/2304/problem/E)
+- [CFC2304_F1.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_F1.cpp) - [Monkey on Trees (Easy Version)](https://codeforces.com/contest/2304/problem/F1)
+- [CFC2304_F1_optimized.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_F1_optimized.cpp) - [Monkey on Trees (Easy Version)](https://codeforces.com/contest/2304/problem/F1)
+- [CFC2304_F2.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_F2.cpp) - [Monkey on Trees (Hard Version)](https://codeforces.com/contest/2304/problem/F2)
+- [CFC2304_G1.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_G1.cpp) - [Second Derivative (Permutation, Small Constraints)](https://codeforces.com/contest/2304/problem/G1)
+- [CFC2304_G2.cpp](/Codeforces/Contests/Division%203/CFC2304/CFC2304_G2.cpp) - [Second Derivative (Permutation)](https://codeforces.com/contest/2304/problem/G2)
+</details>
 </details>
 <details>
 <summary>Division 4</summary>
@@ -314,7 +328,7 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (22 to upsolve)</summary>
+<summary>Codeforces (23 to upsolve)</summary>
 
 <details>
 <summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (1/7 solved · 6 remaining)</summary>
@@ -361,6 +375,11 @@ To Upsolve
 - D2 - [Add and Protect (hard version)](https://codeforces.com/contest/2297/problem/D2)
 - E - [Array Generator](https://codeforces.com/contest/2297/problem/E)
 - F - [Left Right, Right Left...](https://codeforces.com/contest/2297/problem/F)
+</details>
+<details>
+<summary>CFC2304 - Codeforces Round 1142 (Div. 3) (9/10 solved · 1 remaining)</summary>
+
+- H - [Respected Bosses](https://codeforces.com/contest/2304/problem/H)
 </details>
 </details>
 <!-- END_UPSOLVE -->

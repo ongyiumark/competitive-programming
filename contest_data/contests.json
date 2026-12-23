@@ -728,5 +728,50 @@
         "link": "/contest/2297/problem/F"
       }
     }
+  },
+  "CFC2304": {
+    "name": "Codeforces Round 1142 (Div. 3)",
+    "tasks": {
+      "A": {
+        "name": "Tired Knights",
+        "link": "/contest/2304/problem/A"
+      },
+      "B": {
+        "name": "The Last Piece",
+        "link": "/contest/2304/problem/B"
+      },
+      "C": {
+        "name": "Minimum Difference",
+        "link": "/contest/2304/problem/C"
+      },
+      "D": {
+        "name": "Ooowl",
+        "link": "/contest/2304/problem/D"
+      },
+      "E": {
+        "name": "One-Step Shuffle",
+        "link": "/contest/2304/problem/E"
+      },
+      "F1": {
+        "name": "Monkey on Trees (Easy Version)",
+        "link": "/contest/2304/problem/F1"
+      },
+      "F2": {
+        "name": "Monkey on Trees (Hard Version)",
+        "link": "/contest/2304/problem/F2"
+      },
+      "G1": {
+        "name": "Second Derivative (Permutation, Small Constraints)",
+        "link": "/contest/2304/problem/G1"
+      },
+      "G2": {
+        "name": "Second Derivative (Permutation)",
+        "link": "/contest/2304/problem/G2"
+      },
+      "H": {
+        "name": "Respected Bosses",
+        "link": "/contest/2304/problem/H"
+      }
+    }
   }
 }

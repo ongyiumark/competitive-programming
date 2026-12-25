@@ -9,7 +9,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 |Category|Number Solved|
 |:-:|:-:|
 |AtCoder|60|
-|Codeforces|62|
+|Codeforces|65|
 <!-- END_STATS -->
 
 All Problems
@@ -156,8 +156,12 @@ All Problems
 <details>
 <summary>CFC1990 - Codeforces Round 960 (Div. 2)</summary>
 
+- [CFC1990_A.cpp](/Codeforces/Contests/Division%202/CFC1990/CFC1990_A.cpp) - [Submission Bait](https://codeforces.com/contest/1990/problem/A)
+- [CFC1990_B.cpp](/Codeforces/Contests/Division%202/CFC1990/CFC1990_B.cpp) - [Array Craft](https://codeforces.com/contest/1990/problem/B)
 - [CFC1990_C.cpp](/Codeforces/Contests/Division%202/CFC1990/CFC1990_C.cpp) - [Mad MAD Sum](https://codeforces.com/contest/1990/problem/C)
 - [CFC1990_C_optimized.cpp](/Codeforces/Contests/Division%202/CFC1990/CFC1990_C_optimized.cpp) - [Mad MAD Sum](https://codeforces.com/contest/1990/problem/C)
+- [CFC1990_D.cpp](/Codeforces/Contests/Division%202/CFC1990/CFC1990_D.cpp) - [Grid Puzzle](https://codeforces.com/contest/1990/problem/D)
+- [CFC1990_D_optimized.cpp](/Codeforces/Contests/Division%202/CFC1990/CFC1990_D_optimized.cpp) - [Grid Puzzle](https://codeforces.com/contest/1990/problem/D)
 </details>
 <details>
 <summary>CFC2220 - Codeforces Round 1093 (Div. 2)</summary>
@@ -333,7 +337,7 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (19 to upsolve)</summary>
+<summary>Codeforces (16 to upsolve)</summary>
 
 <details>
 <summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (4/7 solved · 3 remaining)</summary>
@@ -343,11 +347,8 @@ To Upsolve
 - G - [Your Loss](https://codeforces.com/contest/1983/problem/G)
 </details>
 <details>
-<summary>CFC1990 - Codeforces Round 960 (Div. 2) (1/7 solved · 6 remaining)</summary>
+<summary>CFC1990 - Codeforces Round 960 (Div. 2) (4/7 solved · 3 remaining)</summary>
 
-- A - [Submission Bait](https://codeforces.com/contest/1990/problem/A)
-- B - [Array Craft](https://codeforces.com/contest/1990/problem/B)
-- D - [Grid Puzzle](https://codeforces.com/contest/1990/problem/D)
 - E1 - [Catch the Mole(Easy Version)](https://codeforces.com/contest/1990/problem/E1)
 - E2 - [Catch the Mole(Hard Version)](https://codeforces.com/contest/1990/problem/E2)
 - F - [Polygonal Segments](https://codeforces.com/contest/1990/problem/F)

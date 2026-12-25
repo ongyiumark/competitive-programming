@@ -42,13 +42,14 @@ void testcase() {
         ans[v] = hi_rank--;
         expected_root_c++;
       }
-      else if (diff == 0 && adj[v].size() > 0) {
+      else if (diff == 0 && adj[v].size() > 1) {
         ans[v] = lo_rank++;
       }
       else { // non-root leaf must have diff = 1;
         cout << -1 << "\n";
         return;
       }
+      q.push_back(v);
     }
   }
 

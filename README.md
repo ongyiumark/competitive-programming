@@ -8,8 +8,8 @@ This is an archive of the problems that I've solved starting Apr 2026.
 <!-- START_STATS -->
 |Category|Number Solved|
 |:-:|:-:|
-|AtCoder|60|
-|Codeforces|65|
+|AtCoder|61|
+|Codeforces|70|
 <!-- END_STATS -->
 
 All Problems
@@ -97,6 +97,7 @@ All Problems
 - [ABC453_C.cpp](/AtCoder/ABC%20400-499/ABC453/ABC453_C.cpp) - [Sneaking Glances](https://atcoder.jp/contests/ABC453/tasks/abc453_c)
 - [ABC453_D.cpp](/AtCoder/ABC%20400-499/ABC453/ABC453_D.cpp) - [Go Straight](https://atcoder.jp/contests/ABC453/tasks/abc453_d)
 - [ABC453_E.cpp](/AtCoder/ABC%20400-499/ABC453/ABC453_E.cpp) - [Team Division](https://atcoder.jp/contests/ABC453/tasks/abc453_e)
+- [ABC453_F.cpp](/AtCoder/ABC%20400-499/ABC453/ABC453_F.cpp) - [Avoid Division](https://atcoder.jp/contests/ABC453/tasks/abc453_f)
 - [ABC453_G.cpp](/AtCoder/ABC%20400-499/ABC453/ABC453_G.cpp) - [Copy Query](https://atcoder.jp/contests/ABC453/tasks/abc453_g)
 </details>
 <details>
@@ -141,6 +142,19 @@ All Problems
 <details>
 <summary>Contests</summary>
 
+<details>
+<summary>Division 1</summary>
+
+<details>
+<summary>CFC2301 - Good Bye 2026</summary>
+
+- [CFC2301_A.cpp](/Codeforces/Contests/Division%201/CFC2301/CFC2301_A.cpp) - [Deletion Game](https://codeforces.com/contest/2301/problem/A)
+- [CFC2301_B.cpp](/Codeforces/Contests/Division%201/CFC2301/CFC2301_B.cpp) - [Eating Contest](https://codeforces.com/contest/2301/problem/B)
+- [CFC2301_C.cpp](/Codeforces/Contests/Division%201/CFC2301/CFC2301_C.cpp) - [Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C)
+- [CFC2301_D.cpp](/Codeforces/Contests/Division%201/CFC2301/CFC2301_D.cpp) - [Blackboards](https://codeforces.com/contest/2301/problem/D)
+- [CFC2301_E.cpp](/Codeforces/Contests/Division%201/CFC2301/CFC2301_E.cpp) - [Mooclear War](https://codeforces.com/contest/2301/problem/E)
+</details>
+</details>
 <details>
 <summary>Division 2</summary>
 
@@ -276,7 +290,7 @@ To Upsolve
 ---
 <!-- START_UPSOLVE -->
 <details>
-<summary>AtCoder (24 to upsolve)</summary>
+<summary>AtCoder (23 to upsolve)</summary>
 
 <details>
 <summary>ABC350 - AtCoder Beginner Contest 350 (1/7 solved · 6 remaining)</summary>
@@ -302,11 +316,6 @@ To Upsolve
 <summary>ABC448 - AtCoder Beginner Contest 448 (6/7 solved · 1 remaining)</summary>
 
 - G - [Conquest](https://atcoder.jp/contests/ABC448/tasks/abc448_g)
-</details>
-<details>
-<summary>ABC453 - AtCoder Beginner Contest 453 (6/7 solved · 1 remaining)</summary>
-
-- F - [Avoid Division](https://atcoder.jp/contests/ABC453/tasks/abc453_f)
 </details>
 <details>
 <summary>ABC454 - Keysight Technologies Programming Contest（AtCoder Beginner Contest 454） (4/7 solved · 3 remaining)</summary>
@@ -337,7 +346,7 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (16 to upsolve)</summary>
+<summary>Codeforces (20 to upsolve)</summary>
 
 <details>
 <summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (4/7 solved · 3 remaining)</summary>
@@ -378,6 +387,14 @@ To Upsolve
 - D2 - [Add and Protect (hard version)](https://codeforces.com/contest/2297/problem/D2)
 - E - [Array Generator](https://codeforces.com/contest/2297/problem/E)
 - F - [Left Right, Right Left...](https://codeforces.com/contest/2297/problem/F)
+</details>
+<details>
+<summary>CFC2301 - Good Bye 2026 (5/9 solved · 4 remaining)</summary>
+
+- F - [Prefix Pandemonium](https://codeforces.com/contest/2301/problem/F)
+- G - [GCD Sorting](https://codeforces.com/contest/2301/problem/G)
+- H - [Eating Contest II](https://codeforces.com/contest/2301/problem/H)
+- I - [Circular Team Trades](https://codeforces.com/contest/2301/problem/I)
 </details>
 </details>
 <!-- END_UPSOLVE -->

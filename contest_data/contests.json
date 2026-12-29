@@ -729,6 +729,47 @@
       }
     }
   },
+  "CFC2301": {
+    "name": "Good Bye 2026",
+    "tasks": {
+      "A": {
+        "name": "Deletion Game",
+        "link": "/contest/2301/problem/A"
+      },
+      "B": {
+        "name": "Eating Contest",
+        "link": "/contest/2301/problem/B"
+      },
+      "C": {
+        "name": "Learning Bitwise Operations",
+        "link": "/contest/2301/problem/C"
+      },
+      "D": {
+        "name": "Blackboards",
+        "link": "/contest/2301/problem/D"
+      },
+      "E": {
+        "name": "Mooclear War",
+        "link": "/contest/2301/problem/E"
+      },
+      "F": {
+        "name": "Prefix Pandemonium",
+        "link": "/contest/2301/problem/F"
+      },
+      "G": {
+        "name": "GCD Sorting",
+        "link": "/contest/2301/problem/G"
+      },
+      "H": {
+        "name": "Eating Contest II",
+        "link": "/contest/2301/problem/H"
+      },
+      "I": {
+        "name": "Circular Team Trades",
+        "link": "/contest/2301/problem/I"
+      }
+    }
+  },
   "CFC2304": {
     "name": "Codeforces Round 1142 (Div. 3)",
     "tasks": {

@@ -8,7 +8,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 <!-- START_STATS -->
 |Category|Number Solved|
 |:-:|:-:|
-|AtCoder|66|
+|AtCoder|70|
 |Codeforces|70|
 <!-- END_STATS -->
 
@@ -24,6 +24,11 @@ All Problems
 <details>
 <summary>ABC350 - AtCoder Beginner Contest 350</summary>
 
+- [ABC350_A.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_A.cpp) - [Past ABCs](https://atcoder.jp/contests/ABC350/tasks/abc350_a)
+- [ABC350_B.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_B.cpp) - [Dentist Aoki](https://atcoder.jp/contests/ABC350/tasks/abc350_b)
+- [ABC350_C.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_C.cpp) - [Sort](https://atcoder.jp/contests/ABC350/tasks/abc350_c)
+- [ABC350_C_optimized.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_C_optimized.cpp) - [Sort](https://atcoder.jp/contests/ABC350/tasks/abc350_c)
+- [ABC350_D.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_D.cpp) - [New Friends](https://atcoder.jp/contests/ABC350/tasks/abc350_d)
 - [ABC350_E.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_E.cpp) - [Toward 0](https://atcoder.jp/contests/ABC350/tasks/abc350_e)
 </details>
 <details>
@@ -299,15 +304,11 @@ To Upsolve
 ---
 <!-- START_UPSOLVE -->
 <details>
-<summary>AtCoder (25 to upsolve)</summary>
+<summary>AtCoder (21 to upsolve)</summary>
 
 <details>
-<summary>ABC350 - AtCoder Beginner Contest 350 (1/7 solved · 6 remaining)</summary>
+<summary>ABC350 - AtCoder Beginner Contest 350 (5/7 solved · 2 remaining)</summary>
 
-- A - [Past ABCs](https://atcoder.jp/contests/ABC350/tasks/abc350_a)
-- B - [Dentist Aoki](https://atcoder.jp/contests/ABC350/tasks/abc350_b)
-- C - [Sort](https://atcoder.jp/contests/ABC350/tasks/abc350_c)
-- D - [New Friends](https://atcoder.jp/contests/ABC350/tasks/abc350_d)
 - F - [Transpose](https://atcoder.jp/contests/ABC350/tasks/abc350_f)
 - G - [Mediator](https://atcoder.jp/contests/ABC350/tasks/abc350_g)
 </details>

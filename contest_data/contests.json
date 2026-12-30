@@ -395,6 +395,39 @@
       }
     }
   },
+  "ABC489": {
+    "name": "UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489)",
+    "tasks": {
+      "A": {
+        "name": "Advent Calendar",
+        "link": "/contests/ABC489/tasks/abc489_a"
+      },
+      "B": {
+        "name": "Matchups",
+        "link": "/contests/ABC489/tasks/abc489_b"
+      },
+      "C": {
+        "name": "Meeting Room Reservation",
+        "link": "/contests/ABC489/tasks/abc489_c"
+      },
+      "D": {
+        "name": "Christmas Wish Exchange",
+        "link": "/contests/ABC489/tasks/abc489_d"
+      },
+      "E": {
+        "name": "Two Santas",
+        "link": "/contests/ABC489/tasks/abc489_e"
+      },
+      "F": {
+        "name": "Koch Curve",
+        "link": "/contests/ABC489/tasks/abc489_f"
+      },
+      "G": {
+        "name": "LCA Hash",
+        "link": "/contests/ABC489/tasks/abc489_g"
+      }
+    }
+  },
   "CFC1983": {
     "name": "Codeforces Round 956 (Div. 2) and ByteRace 2024",
     "tasks": {

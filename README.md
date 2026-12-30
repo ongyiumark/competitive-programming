@@ -8,7 +8,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 <!-- START_STATS -->
 |Category|Number Solved|
 |:-:|:-:|
-|AtCoder|61|
+|AtCoder|66|
 |Codeforces|70|
 <!-- END_STATS -->
 
@@ -133,6 +133,15 @@ All Problems
 - [ABC482_B.cpp](/AtCoder/ABC%20400-499/ABC482/ABC482_B.cpp) - [Blank Bingo](https://atcoder.jp/contests/ABC482/tasks/abc482_b)
 - [ABC482_C.cpp](/AtCoder/ABC%20400-499/ABC482/ABC482_C.cpp) - [Band Count](https://atcoder.jp/contests/ABC482/tasks/abc482_c)
 - [ABC482_D.cpp](/AtCoder/ABC%20400-499/ABC482/ABC482_D.cpp) - [Wannabe Zombie](https://atcoder.jp/contests/ABC482/tasks/abc482_d)
+</details>
+<details>
+<summary>ABC489 - UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489)</summary>
+
+- [ABC489_A.cpp](/AtCoder/ABC%20400-499/ABC489/ABC489_A.cpp) - [Advent Calendar](https://atcoder.jp/contests/ABC489/tasks/abc489_a)
+- [ABC489_B.cpp](/AtCoder/ABC%20400-499/ABC489/ABC489_B.cpp) - [Matchups](https://atcoder.jp/contests/ABC489/tasks/abc489_b)
+- [ABC489_C.cpp](/AtCoder/ABC%20400-499/ABC489/ABC489_C.cpp) - [Meeting Room Reservation](https://atcoder.jp/contests/ABC489/tasks/abc489_c)
+- [ABC489_D.cpp](/AtCoder/ABC%20400-499/ABC489/ABC489_D.cpp) - [Christmas Wish Exchange](https://atcoder.jp/contests/ABC489/tasks/abc489_d)
+- [ABC489_E.cpp](/AtCoder/ABC%20400-499/ABC489/ABC489_E.cpp) - [Two Santas](https://atcoder.jp/contests/ABC489/tasks/abc489_e)
 </details>
 </details>
 </details>
@@ -290,7 +299,7 @@ To Upsolve
 ---
 <!-- START_UPSOLVE -->
 <details>
-<summary>AtCoder (23 to upsolve)</summary>
+<summary>AtCoder (25 to upsolve)</summary>
 
 <details>
 <summary>ABC350 - AtCoder Beginner Contest 350 (1/7 solved · 6 remaining)</summary>
@@ -342,6 +351,12 @@ To Upsolve
 - E - [Diameter Endpoint Colors](https://atcoder.jp/contests/ABC482/tasks/abc482_e)
 - F - [Mod M Divisor](https://atcoder.jp/contests/ABC482/tasks/abc482_f)
 - G - [Degree Harmony 2](https://atcoder.jp/contests/ABC482/tasks/abc482_g)
+</details>
+<details>
+<summary>ABC489 - UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489) (5/7 solved · 2 remaining)</summary>
+
+- F - [Koch Curve](https://atcoder.jp/contests/ABC489/tasks/abc489_f)
+- G - [LCA Hash](https://atcoder.jp/contests/ABC489/tasks/abc489_g)
 </details>
 </details>
 

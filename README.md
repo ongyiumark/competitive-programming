@@ -9,7 +9,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 |Category|Number Solved|
 |:-:|:-:|
 |AtCoder|70|
-|Codeforces|71|
+|Codeforces|72|
 <!-- END_STATS -->
 
 All Problems
@@ -180,6 +180,7 @@ All Problems
 - [CFC1983_C.cpp](/Codeforces/Contests/Division%202/CFC1983/CFC1983_C.cpp) - [Have Your Cake and Eat It Too](https://codeforces.com/contest/1983/problem/C)
 - [CFC1983_D.cpp](/Codeforces/Contests/Division%202/CFC1983/CFC1983_D.cpp) - [Swap Dilemma](https://codeforces.com/contest/1983/problem/D)
 - [CFC1983_D_optimized.cpp](/Codeforces/Contests/Division%202/CFC1983/CFC1983_D_optimized.cpp) - [Swap Dilemma](https://codeforces.com/contest/1983/problem/D)
+- [CFC1983_E.cpp](/Codeforces/Contests/Division%202/CFC1983/CFC1983_E.cpp) - [I Love Balls](https://codeforces.com/contest/1983/problem/E)
 </details>
 <details>
 <summary>CFC1990 - Codeforces Round 960 (Div. 2)</summary>
@@ -363,12 +364,11 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (19 to upsolve)</summary>
+<summary>Codeforces (18 to upsolve)</summary>
 
 <details>
-<summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (4/7 solved · 3 remaining)</summary>
+<summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (5/7 solved · 2 remaining)</summary>
 
-- E - [I Love Balls](https://codeforces.com/contest/1983/problem/E)
 - F - [array-value](https://codeforces.com/contest/1983/problem/F)
 - G - [Your Loss](https://codeforces.com/contest/1983/problem/G)
 </details>

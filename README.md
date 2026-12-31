@@ -8,7 +8,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 <!-- START_STATS -->
 |Category|Number Solved|
 |:-:|:-:|
-|AtCoder|70|
+|AtCoder|74|
 |Codeforces|72|
 <!-- END_STATS -->
 
@@ -34,6 +34,11 @@ All Problems
 <details>
 <summary>ABC380 - AtCoder Beginner Contest 380</summary>
 
+- [ABC380_A.cpp](/AtCoder/ABC%20300-399/ABC380/ABC380_A.cpp) - [123233](https://atcoder.jp/contests/ABC380/tasks/abc380_a)
+- [ABC380_B.cpp](/AtCoder/ABC%20300-399/ABC380/ABC380_B.cpp) - [Hurdle Parsing](https://atcoder.jp/contests/ABC380/tasks/abc380_b)
+- [ABC380_C.cpp](/AtCoder/ABC%20300-399/ABC380/ABC380_C.cpp) - [Move Segment](https://atcoder.jp/contests/ABC380/tasks/abc380_c)
+- [ABC380_D.cpp](/AtCoder/ABC%20300-399/ABC380/ABC380_D.cpp) - [Strange Mirroring](https://atcoder.jp/contests/ABC380/tasks/abc380_d)
+- [ABC380_D_optimized.cpp](/AtCoder/ABC%20300-399/ABC380/ABC380_D_optimized.cpp) - [Strange Mirroring](https://atcoder.jp/contests/ABC380/tasks/abc380_d)
 - [ABC380_E.cpp](/AtCoder/ABC%20300-399/ABC380/ABC380_E.cpp) - [1D Bucket Tool](https://atcoder.jp/contests/ABC380/tasks/abc380_e)
 </details>
 </details>
@@ -306,7 +311,7 @@ To Upsolve
 ---
 <!-- START_UPSOLVE -->
 <details>
-<summary>AtCoder (21 to upsolve)</summary>
+<summary>AtCoder (17 to upsolve)</summary>
 
 <details>
 <summary>ABC350 - AtCoder Beginner Contest 350 (5/7 solved · 2 remaining)</summary>
@@ -315,12 +320,8 @@ To Upsolve
 - G - [Mediator](https://atcoder.jp/contests/ABC350/tasks/abc350_g)
 </details>
 <details>
-<summary>ABC380 - AtCoder Beginner Contest 380 (1/7 solved · 6 remaining)</summary>
+<summary>ABC380 - AtCoder Beginner Contest 380 (5/7 solved · 2 remaining)</summary>
 
-- A - [123233](https://atcoder.jp/contests/ABC380/tasks/abc380_a)
-- B - [Hurdle Parsing](https://atcoder.jp/contests/ABC380/tasks/abc380_b)
-- C - [Move Segment](https://atcoder.jp/contests/ABC380/tasks/abc380_c)
-- D - [Strange Mirroring](https://atcoder.jp/contests/ABC380/tasks/abc380_d)
 - F - [Exchange Game](https://atcoder.jp/contests/ABC380/tasks/abc380_f)
 - G - [Another Shuffle Window](https://atcoder.jp/contests/ABC380/tasks/abc380_g)
 </details>

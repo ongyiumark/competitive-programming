@@ -9,7 +9,7 @@ This is an archive of the problems that I've solved starting Apr 2026.
 |Category|Number Solved|
 |:-:|:-:|
 |AtCoder|70|
-|Codeforces|70|
+|Codeforces|71|
 <!-- END_STATS -->
 
 All Problems
@@ -222,6 +222,7 @@ All Problems
 - [CFC2297_B.cpp](/Codeforces/Contests/Division%202/CFC2297/CFC2297_B.cpp) - [Cut by GCD](https://codeforces.com/contest/2297/problem/B)
 - [CFC2297_C.cpp](/Codeforces/Contests/Division%202/CFC2297/CFC2297_C.cpp) - [MEX and XOR](https://codeforces.com/contest/2297/problem/C)
 - [CFC2297_D1.cpp](/Codeforces/Contests/Division%202/CFC2297/CFC2297_D1.cpp) - [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1)
+- [CFC2297_D2.cpp](/Codeforces/Contests/Division%202/CFC2297/CFC2297_D2.cpp) - [Add and Protect (hard version)](https://codeforces.com/contest/2297/problem/D2)
 </details>
 </details>
 <details>
@@ -362,7 +363,7 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (20 to upsolve)</summary>
+<summary>Codeforces (19 to upsolve)</summary>
 
 <details>
 <summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (4/7 solved · 3 remaining)</summary>
@@ -398,9 +399,8 @@ To Upsolve
 - F - [Homecoming](https://codeforces.com/contest/2294/problem/F)
 </details>
 <details>
-<summary>CFC2297 - Codeforces Round 1141 (Div. 2) (4/7 solved · 3 remaining)</summary>
+<summary>CFC2297 - Codeforces Round 1141 (Div. 2) (5/7 solved · 2 remaining)</summary>
 
-- D2 - [Add and Protect (hard version)](https://codeforces.com/contest/2297/problem/D2)
 - E - [Array Generator](https://codeforces.com/contest/2297/problem/E)
 - F - [Left Right, Right Left...](https://codeforces.com/contest/2297/problem/F)
 </details>

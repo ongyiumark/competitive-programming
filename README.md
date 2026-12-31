@@ -8,8 +8,8 @@ This is an archive of the problems that I've solved starting Apr 2026.
 <!-- START_STATS -->
 |Category|Number Solved|
 |:-:|:-:|
-|AtCoder|74|
-|Codeforces|72|
+|AtCoder|75|
+|Codeforces|73|
 <!-- END_STATS -->
 
 All Problems
@@ -30,6 +30,8 @@ All Problems
 - [ABC350_C_optimized.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_C_optimized.cpp) - [Sort](https://atcoder.jp/contests/ABC350/tasks/abc350_c)
 - [ABC350_D.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_D.cpp) - [New Friends](https://atcoder.jp/contests/ABC350/tasks/abc350_d)
 - [ABC350_E.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_E.cpp) - [Toward 0](https://atcoder.jp/contests/ABC350/tasks/abc350_e)
+- [ABC350_F.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_F.cpp) - [Transpose](https://atcoder.jp/contests/ABC350/tasks/abc350_f)
+- [ABC350_F_optimized.cpp](/AtCoder/ABC%20300-399/ABC350/ABC350_F_optimized.cpp) - [Transpose](https://atcoder.jp/contests/ABC350/tasks/abc350_f)
 </details>
 <details>
 <summary>ABC380 - AtCoder Beginner Contest 380</summary>
@@ -220,6 +222,7 @@ All Problems
 - [CFC2294_A.cpp](/Codeforces/Contests/Division%202/CFC2294/CFC2294_A.cpp) - [Domino String](https://codeforces.com/contest/2294/problem/A)
 - [CFC2294_B.cpp](/Codeforces/Contests/Division%202/CFC2294/CFC2294_B.cpp) - [Koshary II](https://codeforces.com/contest/2294/problem/B)
 - [CFC2294_C.cpp](/Codeforces/Contests/Division%202/CFC2294/CFC2294_C.cpp) - [Double Split Experiment](https://codeforces.com/contest/2294/problem/C)
+- [CFC2294_D.cpp](/Codeforces/Contests/Division%202/CFC2294/CFC2294_D.cpp) - [Drama](https://codeforces.com/contest/2294/problem/D)
 </details>
 <details>
 <summary>CFC2297 - Codeforces Round 1141 (Div. 2)</summary>
@@ -311,12 +314,11 @@ To Upsolve
 ---
 <!-- START_UPSOLVE -->
 <details>
-<summary>AtCoder (17 to upsolve)</summary>
+<summary>AtCoder (16 to upsolve)</summary>
 
 <details>
-<summary>ABC350 - AtCoder Beginner Contest 350 (5/7 solved · 2 remaining)</summary>
+<summary>ABC350 - AtCoder Beginner Contest 350 (6/7 solved · 1 remaining)</summary>
 
-- F - [Transpose](https://atcoder.jp/contests/ABC350/tasks/abc350_f)
 - G - [Mediator](https://atcoder.jp/contests/ABC350/tasks/abc350_g)
 </details>
 <details>
@@ -365,7 +367,7 @@ To Upsolve
 </details>
 
 <details>
-<summary>Codeforces (18 to upsolve)</summary>
+<summary>Codeforces (17 to upsolve)</summary>
 
 <details>
 <summary>CFC1983 - Codeforces Round 956 (Div. 2) and ByteRace 2024 (5/7 solved · 2 remaining)</summary>
@@ -393,9 +395,8 @@ To Upsolve
 - F - [Minus 1 and Minus 2](https://codeforces.com/contest/2293/problem/F)
 </details>
 <details>
-<summary>CFC2294 - Codeforces Round 1139 (Div. 2) (3/6 solved · 3 remaining)</summary>
+<summary>CFC2294 - Codeforces Round 1139 (Div. 2) (4/6 solved · 2 remaining)</summary>
 
-- D - [Drama](https://codeforces.com/contest/2294/problem/D)
 - E - [Magnetic](https://codeforces.com/contest/2294/problem/E)
 - F - [Homecoming](https://codeforces.com/contest/2294/problem/F)
 </details>
